@@ -1,0 +1,789 @@
+{
+	"brand": {
+		"name": "Sate Ayam Gempol",
+		"tagline": "Bumbu kacang diulek tiap jam, tusuk dibolak-balik sampai pinggirnya gosong manis."
+	},
+	"meta": {
+		"title": {
+			"landing": "Sate Ayam Gempol: Warung Sate Ayam Bakar Arang di Ponorogo"
+		},
+		"description": {
+			"landing": "Warung sate ayam di Kauman, Ponorogo. Ayam kampung dibakar arang batok, bumbu kacang diulek tiap jam. 10 tusuk Rp 35.000, buka 16.00 sampai 23.00, pesan dulu dan ambil begitu matang.",
+			"auth": "Pintu masuk panel admin Sate Ayam Gempol untuk pemilik dan staf warung: antrean, penjualan, stok bumbu, dan laporan.",
+			"dashboard": "Panel admin Sate Ayam Gempol: antrean pesanan, produksi tusuk, penjualan harian, stok bumbu, pesanan acara, dan laporan mingguan."
+		}
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"mainNav": "Navigasi utama",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu panel admin",
+		"breadcrumb": "Jejak halaman",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"notifications": "Pemberitahuan"
+	},
+	"theme": {
+		"toDark": "Ganti ke tema gelap",
+		"toLight": "Ganti ke tema terang"
+	},
+	"lang": {
+		"switch": "Ganti bahasa ke Inggris"
+	},
+	"action": {
+		"close": "Tutup",
+		"cancel": "Batal",
+		"save": "Simpan",
+		"delete": "Hapus",
+		"edit": "Ubah",
+		"add": "Tambah"
+	},
+	"form": {
+		"name": "Nama",
+		"phone": "Nomor HP",
+		"note": "Catatan",
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"role": "Peran",
+		"phonePlaceholder": "08xx-xxxx-xxxx"
+	},
+	"validation": {
+		"name": "Isi nama, minimal 2 huruf.",
+		"phone": "Nomor HP harus diawali 08 dan 10 sampai 13 angka.",
+		"required": "Bagian ini wajib diisi.",
+		"email": "Alamat email belum benar.",
+		"minPassword": "Kata sandi minimal {min} karakter.",
+		"positive": "Isi angka lebih dari nol.",
+		"match": "Kata sandi tidak sama.",
+		"agree": "Centang persetujuan dulu."
+	},
+	"landing": {
+		"nav": {
+			"menu": "Menu",
+			"cara": "Cara bakar",
+			"acara": "Pesanan acara",
+			"ulasan": "Kata pelanggan",
+			"lokasi": "Lokasi",
+			"tanya": "Tanya jawab",
+			"staff": "Masuk",
+			"order": "Pesan"
+		},
+		"hero": {
+			"kicker": "Warung sate ayam · Kauman, Ponorogo · Sejak 2011",
+			"h1a": "Warung sate ayam,",
+			"h1b": "bumbu kacang diulek tiap jam.",
+			"lead": "Ayam kampung dipotong dadu tiap siang, ditusuk empat potong, lalu dibakar di atas arang batok sampai pinggirnya gosong manis. Pesan dari rumah, ambil begitu matang.",
+			"scaleLabel": "Tingkat kematangan tusuk",
+			"s1": "Mentah",
+			"s2": "Setengah",
+			"s3": "Matang",
+			"s4": "Gosong manis",
+			"scaleNote": "Kami angkat di antara matang dan gosong manis. Anda bisa memilih saat memesan.",
+			"porsi": "Satu porsi",
+			"tusuk": "tusuk",
+			"price": "Rp 35.000",
+			"priceNote": "Dengan bumbu kacang, irisan bawang, dan acar.",
+			"cta": "Pesan sate",
+			"cta2": "Lihat menu",
+			"visualLabel": "Bungkus kertas cokelat berisi sepuluh tusuk sate ayam di atas podium",
+			"stageTag": "Bungkus 10 tusuk",
+			"photoAlt": "Sate ayam bumbu kecap di piring putih bersama irisan jeruk dan tomat",
+			"hoursLabel": "Buka tiap hari",
+			"hours": "16.00 sampai 23.00",
+			"closed": "Selasa libur",
+			"addr": "Jl. Gempol No. 17, Kauman, Ponorogo",
+			"wrap": {
+				"kicker": "SATE AYAM",
+				"l1": "GEMPOL",
+				"l2": "10 TUSUK",
+				"stamp1": "BAKAR",
+				"stamp2": "ARANG",
+				"foot": "Jl. Gempol 17, Ponorogo"
+			}
+		},
+		"menu": {
+			"label": "Menu dan harga",
+			"title": "Apa yang kami bakar malam ini",
+			"tabs": "Pilih kategori menu",
+			"tab": {
+				"sate": "Sate",
+				"paket": "Paket dan nasi",
+				"tambah": "Bumbu kecap dan tambahan"
+			},
+			"photoAlt": {
+				"sate": "Sate ayam dengan semangkuk bumbu kacang bertabur kacang cincang",
+				"paket": "Panggangan meja berisi tusuk ayam, sayur, dan sambal dalam mangkuk kecil",
+				"tambah": "Sate ayam berlumur bumbu kecap dengan irisan jeruk"
+			},
+			"caption": {
+				"sate": "Bumbu kacang kami ulek kasar, kacangnya masih terasa.",
+				"paket": "Paket piring: sepuluh tusuk, dua lontong, bumbu terpisah.",
+				"tambah": "Bumbu kecap dengan rawit, tomat, dan bawang merah."
+			},
+			"more": "Tambah {name}",
+			"less": "Kurangi {name}",
+			"foot": "Harga sudah termasuk pajak. Bumbu kacang atau kecap dipilih saat memesan."
+		},
+		"cara": {
+			"label": "Cara kami bakar",
+			"title": "Dari bara sampai ke piring, dikerjakan di depan Anda",
+			"p1": "Pukul dua siang ayam kampung sudah di talenan. Kami potong dadu dua sentimeter, tusuk empat potong selang-seling lemak, lalu simpan dingin sampai bara siap. Pukul empat, kipas pertama diayunkan.",
+			"steps": [
+				{
+					"k": "Ayam",
+					"v": "Ayam kampung dari peternak Slahung, dipotong tiap siang, tidak pernah dibekukan."
+				},
+				{
+					"k": "Arang",
+					"v": "Arang batok kelapa. Apinya kecil, asapnya wangi, tanpa bau minyak tanah."
+				},
+				{
+					"k": "Bumbu",
+					"v": "Kacang tanah disangrai, diulek bersama bawang putih dan gula merah, diulang tiap jam."
+				},
+				{
+					"k": "Kipas",
+					"v": "Dibolak-balik tiap 30 detik dan dikipas sampai pinggirnya gosong manis."
+				}
+			],
+			"alt1": "Api menyala di atas ratusan tusuk sate yang sedang dipanggang",
+			"alt2": "Tusuk sate dibolak-balik di atas bara arang",
+			"alt3": "Panggangan meja dengan tusuk ayam dan sayur, ditemani sambal dan acar",
+			"cap1": "Arang batok, bukan briket. Apinya kecil, asapnya wangi.",
+			"cap2": "Dibolak-balik tiap tiga puluh detik.",
+			"cap3": "Meja panggang di depan warung, boleh duduk dekat bara."
+		},
+		"acara": {
+			"label": "Pesanan acara",
+			"title": "Hajatan, arisan, rapat kantor: kami yang bakar",
+			"lead": "Tulis tanggal dan jumlah tusuknya. Kami membawa panggangan ke tempat Anda, atau membakar di warung lalu mengantar masih hangat dalam dus nasi.",
+			"terms": [
+				{
+					"k": "Mulai dari",
+					"v": "100 tusuk"
+				},
+				{
+					"k": "Harga per tusuk",
+					"v": "Rp 3.300"
+				},
+				{
+					"k": "Uang muka",
+					"v": "30 persen"
+				},
+				{
+					"k": "Antar dalam kota",
+					"v": "Gratis"
+				},
+				{
+					"k": "Pesan paling lambat",
+					"v": "2 hari sebelumnya"
+				}
+			],
+			"cta": "Tanya pesanan acara",
+			"flag": {
+				"top": "PESANAN ACARA",
+				"big": "100+",
+				"mid": "TUSUK SEKALI BAKAR",
+				"low": "Rp 3.300 per tusuk"
+			},
+			"flagLabel": "Spanduk oranye tentang pesanan acara berkibar di tiang",
+			"flagNote": "Arahkan kursor ke spanduk, kainnya ikut bergelombang."
+		},
+		"reviews": {
+			"label": "Kata pelanggan",
+			"pick": "Pilih ulasan",
+			"items": [
+				{
+					"who": "pelanggan sejak 2012",
+					"text": "Dulu dibelikan bapak tiap Jumat, sekarang saya yang beli untuk cucu. Bumbunya masih sama, kacangnya masih kasar dan wangi."
+				},
+				{
+					"who": "guru, tinggal di Setono",
+					"text": "Pesan lewat HP jam lima, jam setengah enam sampai sudah matang dan bungkusnya masih panas. Lontongnya tebal, itu yang bikin balik lagi."
+				},
+				{
+					"who": "ketua panitia pengajian",
+					"text": "Dua ratus tusuk untuk pengajian, datang tepat waktu, bapak-bapak minta tambah. Panggangan dibawa sendiri, sisa arang dibersihkan."
+				},
+				{
+					"who": "perawat, pulang jaga malam",
+					"text": "Pulang jaga jam sepuluh masih ada. Saya selalu minta gosong manis, dan mereka ingat."
+				}
+			]
+		},
+		"loc": {
+			"label": "Lokasi dan jam buka",
+			"title": "Cari asapnya, di Jalan Gempol",
+			"addrFull": "Jl. Gempol No. 17, Kauman, Ponorogo 63411",
+			"phone": "0812-5550-0147",
+			"hours": [
+				{
+					"d": "Senin",
+					"h": "16.00 sampai 23.00"
+				},
+				{
+					"d": "Selasa",
+					"h": "Libur",
+					"off": true
+				},
+				{
+					"d": "Rabu",
+					"h": "16.00 sampai 23.00"
+				},
+				{
+					"d": "Kamis",
+					"h": "16.00 sampai 23.00"
+				},
+				{
+					"d": "Jumat",
+					"h": "15.30 sampai 23.30"
+				},
+				{
+					"d": "Sabtu",
+					"h": "15.30 sampai 23.30"
+				},
+				{
+					"d": "Minggu",
+					"h": "15.30 sampai 23.30"
+				}
+			],
+			"copy": "Salin alamat",
+			"copied": "Alamat disalin.",
+			"mapLabel": "Peta ilustrasi sekitar warung dengan penanda di Jalan Gempol",
+			"mapNote": "Ilustrasi, bukan peta berskala.",
+			"street1": "Jl. Pahlawan",
+			"street2": "Jl. Gempol",
+			"street3": "Jl. Kauman",
+			"park": "Alun-alun",
+			"river": "Kali",
+			"pin": "Sate Ayam Gempol"
+		},
+		"faq": {
+			"label": "Tanya jawab",
+			"title": "Yang sering ditanyakan sebelum datang",
+			"items": [
+				{
+					"q": "Bisa pesan dulu supaya tidak antre?",
+					"a": "Bisa. Pilih menu, pilih jam ambil, dan kami bakar supaya matang tepat saat Anda tiba. Pesan paling lambat satu jam sebelumnya."
+				},
+				{
+					"q": "Jam berapa paling ramai?",
+					"a": "Sekitar pukul tujuh sampai delapan malam, terutama Jumat sampai Minggu. Sebelum pukul enam biasanya masih lengang."
+				},
+				{
+					"q": "Ayamnya halal? Bumbunya pedas?",
+					"a": "Halal, dipotong sendiri tiap siang. Bumbu kacang tidak pedas; sambal rawit ada di meja, ambil sesuai selera."
+				},
+				{
+					"q": "Bisa tanpa lontong atau diganti nasi?",
+					"a": "Bisa. Sebut saat memesan. Nasi kecil sebagai pengganti lontong tidak menambah harga."
+				},
+				{
+					"q": "Terima QRIS?",
+					"a": "Terima QRIS dan tunai. Untuk pesanan acara boleh membayar uang muka lewat transfer."
+				},
+				{
+					"q": "Sate sisa malam dijual lagi besok?",
+					"a": "Tidak. Sisa tusuk mentah kami bakar untuk makan karyawan, besok tusuknya baru lagi."
+				}
+			]
+		},
+		"footer": {
+			"visit": "Kunjungi",
+			"hours": "Buka 16.00 sampai 23.00, Selasa libur",
+			"contact": "Hubungi",
+			"social": [
+				"Instagram @sateayamgempol",
+				"Facebook Sate Ayam Gempol"
+			],
+			"rights": "© 2026 Sate Ayam Gempol, Ponorogo.",
+			"staff": "Masuk staf",
+			"credit": "Template oleh SumberDev"
+		}
+	},
+	"menu": {
+		"items": {
+			"sate10": {
+				"name": "Sate ayam 10 tusuk",
+				"note": "Satu porsi penuh, bumbu kacang, bawang, acar"
+			},
+			"sate5": {
+				"name": "Sate ayam 5 tusuk",
+				"note": "Porsi ringan, pas untuk anak"
+			},
+			"ati5": {
+				"name": "Sate ati ampela 5 tusuk",
+				"note": "Dibakar lebih lama, bumbu agak manis"
+			},
+			"kulit5": {
+				"name": "Sate kulit 5 tusuk",
+				"note": "Renyah di pinggir, dibakar paling akhir"
+			},
+			"puyuh3": {
+				"name": "Sate telur puyuh 3 tusuk",
+				"note": "Pelengkap, gurih manis"
+			},
+			"piring": {
+				"name": "Paket piring",
+				"note": "10 tusuk, 2 lontong, bumbu kacang"
+			},
+			"hemat": {
+				"name": "Paket hemat",
+				"note": "5 tusuk dan nasi putih"
+			},
+			"keluarga": {
+				"name": "Paket keluarga",
+				"note": "40 tusuk, 8 lontong, 2 wadah bumbu"
+			},
+			"lontong": {
+				"name": "Lontong tambahan",
+				"note": "Per potong, dipotong tebal"
+			},
+			"nasi": {
+				"name": "Nasi putih",
+				"note": "Seporsi kecil"
+			},
+			"kecap10": {
+				"name": "Sate bumbu kecap 10 tusuk",
+				"note": "Kecap manis, rawit, tomat, bawang merah"
+			},
+			"esteh": {
+				"name": "Es teh manis",
+				"note": "Teh seduh pekat, gula batu"
+			},
+			"poci": {
+				"name": "Teh poci panas",
+				"note": "Satu teko kecil, gula batu"
+			},
+			"kerupuk": {
+				"name": "Kerupuk",
+				"note": "Satu bungkus"
+			},
+			"kacangx": {
+				"name": "Bumbu kacang tambahan",
+				"note": "Satu wadah kecil"
+			}
+		}
+	},
+	"order": {
+		"tray": "Baki pesanan",
+		"trayLine": "{items} item, {sticks} tusuk, {total}",
+		"open": "Atur dan pesan",
+		"title": "Pesanan Anda",
+		"demoNote": "Ini contoh tampilan: pesanan tidak dikirim ke mana pun.",
+		"empty": "Belum ada menu di baki. Tutup jendela ini dan tekan tombol tambah.",
+		"emptyError": "Pilih minimal satu menu.",
+		"total": "Jumlah",
+		"slot": "Jam ambil",
+		"doneness": "Kematangan",
+		"sauce": "Bumbu",
+		"opt": {
+			"matang": "Matang",
+			"gosong": "Gosong manis",
+			"kacang": "Kacang",
+			"kecap": "Kecap"
+		},
+		"notePh": "Mis. lontong dipisah, tanpa bawang",
+		"submit": "Kirim pesanan",
+		"success": "Pesanan dicatat. Kami siapkan untuk jam {slot}."
+	},
+	"event": {
+		"title": "Tanya pesanan acara",
+		"date": "Tanggal acara",
+		"sticks": "Jumlah tusuk",
+		"sticksHint": "Mulai dari 100 tusuk.",
+		"minError": "Pesanan acara mulai dari 100 tusuk.",
+		"notePh": "Alamat acara, jam antar, bumbu kacang atau kecap",
+		"submit": "Kirim pertanyaan",
+		"success": "Terima kasih. Kami hubungi Anda lewat HP dalam satu hari."
+	},
+	"error": {
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Alamat yang Anda buka tidak ada di warung ini.",
+		"home": "Ke beranda"
+	},
+	"nav": {
+		"dashboard": "Antrean",
+		"tusukan": "Produksi tusukan",
+		"penjualan": "Penjualan harian",
+		"bumbu": "Stok bumbu kacang",
+		"acara": "Pesanan acara",
+		"laporan": "Laporan mingguan"
+	},
+	"shell": {
+		"branch": "Cabang",
+		"branchChanged": "Cabang diganti ke {name}.",
+		"search": "Cari menu",
+		"noMatch": "Tidak ada menu yang cocok.",
+		"user": "Pak Gempol",
+		"role": "Pemilik",
+		"website": "Lihat website",
+		"logout": "Keluar",
+		"shift": "Shift sore",
+		"shiftFull": "Shift sore 16.00 sampai 23.00",
+		"quickSale": "Catat penjualan",
+		"quickSaleShort": "Catat"
+	},
+	"auth": {
+		"back": "Ke website",
+		"demoNote": "Ini contoh tampilan. Tombol masuk langsung membuka panel tanpa memeriksa kata sandi.",
+		"login": {
+			"label": "Panel admin",
+			"title": "Masuk ke dapur",
+			"subtitle": "Untuk pemilik dan staf Sate Ayam Gempol.",
+			"remember": "Ingat saya",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"noAccount": "Staf baru?",
+			"register": "Daftarkan akun",
+			"success": "Selamat sore, Pak Gempol."
+		},
+		"register": {
+			"label": "Akun staf",
+			"title": "Daftarkan staf baru",
+			"subtitle": "Satu akun untuk satu orang, supaya catatan produksi jelas siapa yang mengisi.",
+			"submit": "Buat akun",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun dibuat. Selamat bekerja.",
+			"passwordHint": "Minimal 8 karakter.",
+			"agree": "Saya akan memakai akun ini hanya untuk pekerjaan warung."
+		},
+		"forgot": {
+			"label": "Lupa kata sandi",
+			"title": "Atur ulang kata sandi",
+			"subtitle": "Tulis email akun Anda. Kami kirim tautan untuk membuat kata sandi baru.",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Tautan terkirim",
+			"sentText": "Jika {email} terdaftar, tautan atur ulang sudah dikirim. Periksa juga folder spam."
+		}
+	},
+	"role": {
+		"pembakar": "Pembakar",
+		"kasir": "Kasir",
+		"pemilik": "Pemilik"
+	},
+	"table": {
+		"search": "Cari",
+		"empty": "Tidak ada data yang cocok.",
+		"showing": "Menampilkan {from} sampai {to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Halaman tabel",
+		"actions": "Aksi",
+		"allStates": "Semua status",
+		"allPay": "Semua metode",
+		"filterState": "Filter status",
+		"editRow": "Ubah {id}",
+		"deleteRow": "Hapus {id}"
+	},
+	"toast": {
+		"created": "Data ditambahkan.",
+		"updated": "Data diperbarui.",
+		"deleted": "Data dihapus."
+	},
+	"confirm": {
+		"title": "Hapus data?",
+		"text": "{id} akan dihapus dari daftar. Tindakan ini tidak bisa dibatalkan."
+	},
+	"status": {
+		"selesai": "Selesai",
+		"berjalan": "Berjalan",
+		"libur": "Libur",
+		"sisa": "Ada sisa",
+		"aman": "Aman",
+		"pas": "Pas-pasan",
+		"menipis": "Menipis",
+		"habis": "Habis",
+		"menunggu": "Menunggu DP",
+		"dp": "DP masuk",
+		"dibakar": "Dibakar",
+		"diantar": "Diantar",
+		"batal": "Batal"
+	},
+	"sauce": {
+		"kacang": "Kacang",
+		"kecap": "Kecap"
+	},
+	"kind": {
+		"dine": "Makan sini",
+		"bungkus": "Bungkus",
+		"antar": "Antar"
+	},
+	"pay": {
+		"tunai": "Tunai",
+		"qris": "QRIS",
+		"transfer": "Transfer"
+	},
+	"day": {
+		"sen": "Sen",
+		"sel": "Sel",
+		"rab": "Rab",
+		"kam": "Kam",
+		"jum": "Jum",
+		"sab": "Sab",
+		"min": "Min"
+	},
+	"unit": {
+		"kg": "kg",
+		"liter": "liter",
+		"karung": "karung",
+		"ikat": "ikat",
+		"pak": "pak",
+		"bal": "bal"
+	},
+	"kindEvent": {
+		"hajatan": "Hajatan",
+		"arisan": "Arisan",
+		"kantor": "Kantor",
+		"pengajian": "Pengajian",
+		"ulangtahun": "Ulang tahun",
+		"reuni": "Reuni"
+	},
+	"note": {
+		"pedas": "Pedas",
+		"tanpa_lontong": "Tanpa lontong",
+		"kulit_renyah": "Kulit renyah",
+		"bumbu_dipisah": "Bumbu dipisah"
+	},
+	"stock": {
+		"kacang": "Kacang tanah",
+		"kecap": "Kecap manis",
+		"bawangMerah": "Bawang merah",
+		"bawangPutih": "Bawang putih",
+		"cabaiRawit": "Cabai rawit",
+		"cabaiMerah": "Cabai merah",
+		"gulaMerah": "Gula merah",
+		"garam": "Garam",
+		"terasi": "Terasi",
+		"jeruk": "Jeruk nipis",
+		"kemiri": "Kemiri",
+		"merica": "Merica",
+		"ketumbar": "Ketumbar",
+		"minyak": "Minyak goreng",
+		"arang": "Arang batok",
+		"bambu": "Tusuk bambu",
+		"daun": "Daun pisang",
+		"kertasBungkus": "Kertas bungkus",
+		"karet": "Karet gelang",
+		"plastikBumbu": "Wadah bumbu",
+		"lontongBeras": "Beras lontong",
+		"beras": "Beras nasi",
+		"kerupuk": "Kerupuk",
+		"teh": "Teh",
+		"gulaPasir": "Gula pasir",
+		"tomat": "Tomat",
+		"acar": "Acar"
+	},
+	"dash": {
+		"label": "Gempol Kauman",
+		"title": "Papan antrean",
+		"new": "Pesanan baru",
+		"moved": "Dipindah ke {col}.",
+		"added": "Pesanan masuk antrean.",
+		"kpi": {
+			"perHour": "Masuk per jam",
+			"peak": "puncak 19.00",
+			"perHourChart": "Batang jumlah pesanan masuk tiap jam, 16.00 sampai 22.00",
+			"wait": "Waktu tunggu",
+			"waitDelta": "2 mnt lebih cepat",
+			"target": "Selesai dan target",
+			"targetSub": "pesanan",
+			"targetChart": "Cincin pesanan selesai terhadap target hari ini",
+			"targetLeft": "Tinggal {n} pesanan lagi",
+			"value": "Nilai transaksi",
+			"valueDelta": "+8% dari kemarin"
+		},
+		"orders": "{n} pesanan",
+		"minutes": "{n} mnt",
+		"board": "Papan kerja",
+		"boardHint": "Geser kartu atau tekan panah",
+		"col": {
+			"masuk": "Masuk",
+			"dibakar": "Dibakar",
+			"menunggu": "Siap diambil",
+			"selesai": "Selesai"
+		},
+		"cardLine": "{n} tusuk, {sauce}, {kind}",
+		"advance": "Pindahkan {id} ke {col}",
+		"emptyCol": "Kosong",
+		"trend": "Tusuk terjual",
+		"trendUnit": "7 hari",
+		"trendChart": "Garis tusuk terjual per hari minggu ini dibanding minggu lalu",
+		"thisWeek": "Minggu ini",
+		"lastWeek": "Minggu lalu",
+		"mix": "Isi pesanan",
+		"mixUnit": "persen",
+		"mixSate": "Sate daging",
+		"mixKulit": "Sate kulit",
+		"mixAti": "Ati ampela",
+		"mixLontong": "Lontong",
+		"mixCenter": "tusuk dan lontong",
+		"mixChart": "Donat komposisi isi pesanan",
+		"heat": "Jam sibuk",
+		"heatUnit": "pesanan per jam",
+		"heatChart": "Peta panas pesanan per hari dan jam",
+		"top": "Menu terlaris",
+		"topUnit": "porsi, 30 hari",
+		"d": {
+			"sticks": "Jumlah tusuk",
+			"lontong": "Lontong",
+			"sauce": "Bumbu",
+			"kind": "Jenis",
+			"time": "Jam masuk",
+			"note": "Catatan"
+		},
+		"noNote": "Tidak ada",
+		"sticksN": "{n} tusuk",
+		"moveTo": "Pindah ke {col}"
+	},
+	"tusuk": {
+		"label": "Dapur bakar",
+		"add": "Catat produksi",
+		"edit": "Ubah produksi",
+		"col": {
+			"date": "Tanggal",
+			"kg": "Ayam",
+			"sticks": "Tusuk",
+			"skin": "Kulit",
+			"liver": "Ati ampela",
+			"freezer": "Sisa freezer",
+			"crew": "Petugas",
+			"state": "Status"
+		},
+		"ind": {
+			"sticks": "Tusuk dibuat",
+			"today": "hari ini",
+			"sticksChart": "Batang tusuk dibuat per hari, 14 hari terakhir",
+			"kg": "Ayam dipotong",
+			"perKg": "27 tusuk per kg",
+			"freezer": "Sisa tusuk mentah di freezer",
+			"cap": "kapasitas 120"
+		}
+	},
+	"jual": {
+		"label": "Kasir",
+		"add": "Catat penjualan",
+		"edit": "Ubah penjualan",
+		"walkin": "Pembeli umum",
+		"autoHint": "Hitungan otomatis: {v}",
+		"col": {
+			"id": "Nota",
+			"time": "Waktu",
+			"customer": "Pembeli",
+			"sticks": "Tusuk",
+			"lontong": "Lontong",
+			"sauce": "Bumbu",
+			"payment": "Bayar",
+			"total": "Total",
+			"kind": "Jenis"
+		},
+		"ind": {
+			"revenue": "Omzet hari ini",
+			"trx": "{n} transaksi",
+			"sticks": "Tusuk terjual hari ini",
+			"per10": "{n} porsi 10 tusuk",
+			"goal": "Target hari ini 600 tusuk",
+			"pay": "Metode bayar",
+			"payChart": "Pembagian omzet menurut metode bayar"
+		}
+	},
+	"bumbu": {
+		"label": "Dapur bumbu",
+		"add": "Tambah bahan",
+		"edit": "Ubah bahan",
+		"unit": "Satuan",
+		"min": "Batas minimum",
+		"none": "Tidak ada",
+		"noMin": "Tanpa batas",
+		"col": {
+			"name": "Bahan",
+			"stock": "Stok",
+			"level": "Tingkat",
+			"portion": "Takaran per porsi",
+			"price": "Harga satuan",
+			"supplier": "Pemasok",
+			"state": "Status"
+		},
+		"ind": {
+			"low": "Perlu dibeli",
+			"lowN": "{n} bahan",
+			"of": "dari {n} bahan",
+			"portions": "Porsi dari stok kacang",
+			"portionsSub": "70 g per porsi",
+			"arang": "Arang tersisa {n} karung",
+			"tight": "Paling tipis dari batas"
+		}
+	},
+	"acara": {
+		"label": "Buku pesanan",
+		"add": "Catat pesanan acara",
+		"edit": "Ubah pesanan acara",
+		"kind": "Jenis acara",
+		"place": "Lokasi",
+		"time": "Jam antar",
+		"col": {
+			"id": "Kode",
+			"name": "Pemesan",
+			"date": "Waktu",
+			"sticks": "Tusuk",
+			"total": "Total",
+			"dp": "Uang muka",
+			"state": "Status"
+		},
+		"ind": {
+			"cal": "Tusuk 14 hari ke depan",
+			"days": "per hari",
+			"calChart": "Batang jumlah tusuk pesanan acara per hari, 14 hari ke depan",
+			"dp": "Uang muka terkumpul",
+			"of": "dari {v}",
+			"next": "Acara berikutnya",
+			"none": "Belum ada"
+		}
+	},
+	"lap": {
+		"label": "Ringkasan",
+		"export": "Unduh",
+		"exportInfo": "Contoh tampilan: berkas laporan tidak diunduh.",
+		"add": "Catatan laporan",
+		"noteTitle": "Judul catatan",
+		"noteSaved": "Catatan disimpan.",
+		"chart": "Tusuk per hari",
+		"chartUnit": "tusuk",
+		"chartLabel": "Garis tusuk terjual per hari, minggu dipilih dibanding minggu sebelumnya",
+		"chartNow": "Minggu dipilih",
+		"chartPrev": "Minggu sebelumnya",
+		"week": "Pilih minggu",
+		"w1": "Minggu ini",
+		"w2": "Minggu lalu",
+		"w3": "2 minggu lalu",
+		"w4": "3 minggu lalu",
+		"wAll": "Semua, 28 hari",
+		"searchPh": "Cari kode laporan",
+		"busiest": "Paling ramai",
+		"busy": "Ramai",
+		"normal": "Biasa",
+		"col": {
+			"date": "Hari",
+			"sticks": "Tusuk",
+			"revenue": "Omzet",
+			"purchase": "Belanja",
+			"profit": "Laba",
+			"flag": "Catatan"
+		},
+		"ind": {
+			"revenue": "Omzet minggu",
+			"profit": "laba {v}",
+			"sticks": "Tusuk terjual",
+			"days": "{n} hari buka",
+			"sticksChart": "Batang tusuk terjual per hari",
+			"best": "Hari paling ramai"
+		}
+	},
+	"kbd": {
+		"search": "Ctrl K"
+	}
+}

@@ -1,0 +1,789 @@
+{
+	"brand": {
+		"name": "Sate Ayam Gempol",
+		"tagline": "Peanut sauce ground every hour, skewers turned until the edges char sweet."
+	},
+	"meta": {
+		"title": {
+			"landing": "Sate Ayam Gempol: Charcoal Chicken Satay Stall in Ponorogo"
+		},
+		"description": {
+			"landing": "A chicken satay stall in Kauman, Ponorogo. Free-range chicken grilled over coconut-shell charcoal, peanut sauce ground every hour. 10 skewers Rp 35,000, open 4 pm to 11 pm, order ahead and pick up hot.",
+			"auth": "Staff entrance to the Sate Ayam Gempol admin panel for owners and crew: queue, sales, sauce stock, and reports.",
+			"dashboard": "Sate Ayam Gempol admin panel: order queue, skewer production, daily sales, sauce stock, catering orders, and weekly reports."
+		}
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"mainNav": "Main navigation",
+		"closeMenu": "Close menu",
+		"sidebar": "Admin panel menu",
+		"breadcrumb": "Breadcrumb",
+		"toggleSidebar": "Open or close the side menu",
+		"notifications": "Notifications"
+	},
+	"theme": {
+		"toDark": "Switch to dark theme",
+		"toLight": "Switch to light theme"
+	},
+	"lang": {
+		"switch": "Switch language to Indonesian"
+	},
+	"action": {
+		"close": "Close",
+		"cancel": "Cancel",
+		"save": "Save",
+		"delete": "Delete",
+		"edit": "Edit",
+		"add": "Add"
+	},
+	"form": {
+		"name": "Name",
+		"phone": "Mobile number",
+		"note": "Notes",
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"role": "Role",
+		"phonePlaceholder": "08xx-xxxx-xxxx"
+	},
+	"validation": {
+		"name": "Enter a name, at least 2 letters.",
+		"phone": "Mobile number must start with 08 and have 10 to 13 digits.",
+		"required": "This field is required.",
+		"email": "That email address does not look right.",
+		"minPassword": "Password needs at least {min} characters.",
+		"positive": "Enter a number above zero.",
+		"match": "Passwords do not match.",
+		"agree": "Please tick the agreement first."
+	},
+	"landing": {
+		"nav": {
+			"menu": "Menu",
+			"cara": "How we grill",
+			"acara": "Catering",
+			"ulasan": "Reviews",
+			"lokasi": "Find us",
+			"tanya": "FAQ",
+			"staff": "Staff login",
+			"order": "Order"
+		},
+		"hero": {
+			"kicker": "Chicken satay stall · Kauman, Ponorogo · Since 2011",
+			"h1a": "Chicken satay stall,",
+			"h1b": "peanut sauce ground every hour.",
+			"lead": "Free-range chicken is diced by hand each noon, four pieces to a skewer, then grilled over coconut-shell charcoal until the edges char sweet. Order from home, pick up piping hot.",
+			"scaleLabel": "How done a skewer is",
+			"s1": "Raw",
+			"s2": "Half",
+			"s3": "Done",
+			"s4": "Sweet char",
+			"scaleNote": "We pull them between done and sweet char. You choose when ordering.",
+			"porsi": "One serving",
+			"tusuk": "skewers",
+			"price": "Rp 35,000",
+			"priceNote": "With peanut sauce, sliced shallots, and pickles.",
+			"cta": "Order satay",
+			"cta2": "See the menu",
+			"visualLabel": "A brown paper wrap holding ten chicken satay skewers on a podium",
+			"stageTag": "Wrap of 10 skewers",
+			"photoAlt": "Chicken satay in sweet soy glaze on a white plate with orange wedges and tomatoes",
+			"hoursLabel": "Open every day",
+			"hours": "4 pm to 11 pm",
+			"closed": "Closed on Tuesdays",
+			"addr": "Jl. Gempol No. 17, Kauman, Ponorogo",
+			"wrap": {
+				"kicker": "CHICKEN SATAY",
+				"l1": "GEMPOL",
+				"l2": "10 STICKS",
+				"stamp1": "CHARCOAL",
+				"stamp2": "GRILLED",
+				"foot": "Jl. Gempol 17, Ponorogo"
+			}
+		},
+		"menu": {
+			"label": "Menu and prices",
+			"title": "What is on the coals tonight",
+			"tabs": "Choose a menu category",
+			"tab": {
+				"sate": "Satay",
+				"paket": "Sets and rice",
+				"tambah": "Soy glaze and extras"
+			},
+			"photoAlt": {
+				"sate": "Chicken satay with a bowl of peanut sauce topped with crushed peanuts",
+				"paket": "A tabletop grill with chicken skewers, vegetables, and small bowls of sambal",
+				"tambah": "Chicken satay coated in sweet soy glaze with orange wedges"
+			},
+			"caption": {
+				"sate": "We grind the peanut sauce coarse, so you can still taste the nuts.",
+				"paket": "The plate set: ten skewers, two rice cakes, sauce on the side.",
+				"tambah": "Sweet soy glaze with bird's eye chili, tomato, and shallots."
+			},
+			"more": "Add {name}",
+			"less": "Remove one {name}",
+			"foot": "Prices include tax. Pick peanut or soy sauce when you order."
+		},
+		"cara": {
+			"label": "How we grill",
+			"title": "From the coals to your plate, all done in front of you",
+			"p1": "By two in the afternoon the free-range chicken is on the board. We dice it to two centimetres, thread four pieces to a skewer with fat in between, and keep it cold until the coals are ready. At four, the first fan swings.",
+			"steps": [
+				{
+					"k": "Chicken",
+					"v": "Free-range chicken from a Slahung farmer, cut fresh each noon, never frozen."
+				},
+				{
+					"k": "Charcoal",
+					"v": "Coconut-shell charcoal. Small flame, fragrant smoke, no kerosene smell."
+				},
+				{
+					"k": "Sauce",
+					"v": "Peanuts roasted and ground with garlic and palm sugar, made again every hour."
+				},
+				{
+					"k": "Fan",
+					"v": "Turned every 30 seconds and fanned until the edges char sweet."
+				}
+			],
+			"alt1": "Flames rising over hundreds of satay skewers on the grill",
+			"alt2": "Skewers being turned over glowing charcoal",
+			"alt3": "A tabletop grill with chicken and vegetable skewers beside sambal and pickles",
+			"cap1": "Shell charcoal, not briquettes. Small flame, fragrant smoke.",
+			"cap2": "Turned every thirty seconds.",
+			"cap3": "The grill table sits at the front, sit as close to the coals as you like."
+		},
+		"acara": {
+			"label": "Catering orders",
+			"title": "Weddings, gatherings, office meetings: we do the grilling",
+			"lead": "Tell us the date and how many skewers. We bring the grill to your place, or grill at the stall and deliver warm in rice boxes.",
+			"terms": [
+				{
+					"k": "From",
+					"v": "100 skewers"
+				},
+				{
+					"k": "Price per skewer",
+					"v": "Rp 3,300"
+				},
+				{
+					"k": "Deposit",
+					"v": "30 percent"
+				},
+				{
+					"k": "Delivery in town",
+					"v": "Free"
+				},
+				{
+					"k": "Order at least",
+					"v": "2 days ahead"
+				}
+			],
+			"cta": "Ask about catering",
+			"flag": {
+				"top": "CATERING ORDERS",
+				"big": "100+",
+				"mid": "SKEWERS PER EVENT",
+				"low": "Rp 3,300 per skewer"
+			},
+			"flagLabel": "An orange banner about catering orders waving on a pole",
+			"flagNote": "Move your cursor over the banner and the cloth ripples."
+		},
+		"reviews": {
+			"label": "What customers say",
+			"pick": "Choose a review",
+			"items": [
+				{
+					"who": "regular since 2012",
+					"text": "My father bought it every Friday, now I buy it for my grandchildren. The sauce is the same, the peanuts still coarse and fragrant."
+				},
+				{
+					"who": "teacher, lives in Setono",
+					"text": "I ordered by phone at five, got there at half past and it was just done, the wrap still hot. The thick rice cake is why I keep coming back."
+				},
+				{
+					"who": "head of the prayer-gathering committee",
+					"text": "Two hundred skewers for our gathering, on time, and the men asked for more. They brought their own grill and cleaned up the charcoal."
+				},
+				{
+					"who": "nurse, off a night shift",
+					"text": "Coming off shift at ten there are still skewers. I always ask for sweet char, and they remember."
+				}
+			]
+		},
+		"loc": {
+			"label": "Location and hours",
+			"title": "Follow the smoke to Jalan Gempol",
+			"addrFull": "Jl. Gempol No. 17, Kauman, Ponorogo 63411",
+			"phone": "0812-5550-0147",
+			"hours": [
+				{
+					"d": "Monday",
+					"h": "4 pm to 11 pm"
+				},
+				{
+					"d": "Tuesday",
+					"h": "Closed",
+					"off": true
+				},
+				{
+					"d": "Wednesday",
+					"h": "4 pm to 11 pm"
+				},
+				{
+					"d": "Thursday",
+					"h": "4 pm to 11 pm"
+				},
+				{
+					"d": "Friday",
+					"h": "3.30 pm to 11.30 pm"
+				},
+				{
+					"d": "Saturday",
+					"h": "3.30 pm to 11.30 pm"
+				},
+				{
+					"d": "Sunday",
+					"h": "3.30 pm to 11.30 pm"
+				}
+			],
+			"copy": "Copy address",
+			"copied": "Address copied.",
+			"mapLabel": "Illustrated map around the stall with a marker on Jalan Gempol",
+			"mapNote": "An illustration, not a scaled map.",
+			"street1": "Jl. Pahlawan",
+			"street2": "Jl. Gempol",
+			"street3": "Jl. Kauman",
+			"park": "Town square",
+			"river": "River",
+			"pin": "Sate Ayam Gempol"
+		},
+		"faq": {
+			"label": "FAQ",
+			"title": "Asked most before people come",
+			"items": [
+				{
+					"q": "Can I order ahead to skip the line?",
+					"a": "Yes. Pick your menu and a pickup time and we grill so it is done just as you arrive. Order at least one hour ahead."
+				},
+				{
+					"q": "What time is busiest?",
+					"a": "Around seven to eight in the evening, especially Friday to Sunday. Before six it is usually quiet."
+				},
+				{
+					"q": "Is the chicken halal? Is the sauce spicy?",
+					"a": "Halal, and cut by us every noon. The peanut sauce is not spicy; chili sambal is on the table, take what you like."
+				},
+				{
+					"q": "Can I skip the rice cake or swap it for rice?",
+					"a": "Yes, just say so when ordering. A small rice swap costs nothing extra."
+				},
+				{
+					"q": "Do you take QRIS?",
+					"a": "We take QRIS and cash. For catering orders the deposit can be paid by bank transfer."
+				},
+				{
+					"q": "Is leftover satay sold again the next day?",
+					"a": "No. Leftover raw skewers are grilled for the crew's meal, and the next day's skewers are made fresh."
+				}
+			]
+		},
+		"footer": {
+			"visit": "Visit",
+			"hours": "Open 4 pm to 11 pm, closed Tuesdays",
+			"contact": "Contact",
+			"social": [
+				"Instagram @sateayamgempol",
+				"Facebook Sate Ayam Gempol"
+			],
+			"rights": "© 2026 Sate Ayam Gempol, Ponorogo.",
+			"staff": "Staff login",
+			"credit": "Template by SumberDev"
+		}
+	},
+	"menu": {
+		"items": {
+			"sate10": {
+				"name": "Chicken satay, 10 skewers",
+				"note": "A full serving with peanut sauce, shallots, pickles"
+			},
+			"sate5": {
+				"name": "Chicken satay, 5 skewers",
+				"note": "A lighter serving, good for kids"
+			},
+			"ati5": {
+				"name": "Chicken liver and gizzard, 5 skewers",
+				"note": "Grilled longer, slightly sweet glaze"
+			},
+			"kulit5": {
+				"name": "Chicken skin, 5 skewers",
+				"note": "Crisp at the edges, grilled last"
+			},
+			"puyuh3": {
+				"name": "Quail eggs, 3 skewers",
+				"note": "A side, savory and sweet"
+			},
+			"piring": {
+				"name": "Plate set",
+				"note": "10 skewers, 2 rice cakes, peanut sauce"
+			},
+			"hemat": {
+				"name": "Budget set",
+				"note": "5 skewers and steamed rice"
+			},
+			"keluarga": {
+				"name": "Family set",
+				"note": "40 skewers, 8 rice cakes, 2 tubs of sauce"
+			},
+			"lontong": {
+				"name": "Extra rice cake",
+				"note": "Per piece, cut thick"
+			},
+			"nasi": {
+				"name": "Steamed rice",
+				"note": "A small serving"
+			},
+			"kecap10": {
+				"name": "Soy-glazed satay, 10 skewers",
+				"note": "Sweet soy, chili, tomato, shallots"
+			},
+			"esteh": {
+				"name": "Sweet iced tea",
+				"note": "Strong brewed tea, rock sugar"
+			},
+			"poci": {
+				"name": "Hot clay-pot tea",
+				"note": "A small pot, rock sugar"
+			},
+			"kerupuk": {
+				"name": "Crackers",
+				"note": "One bag"
+			},
+			"kacangx": {
+				"name": "Extra peanut sauce",
+				"note": "One small tub"
+			}
+		}
+	},
+	"order": {
+		"tray": "Order tray",
+		"trayLine": "{items} items, {sticks} skewers, {total}",
+		"open": "Review and order",
+		"title": "Your order",
+		"demoNote": "This is a sample screen: the order is not sent anywhere.",
+		"empty": "Nothing in the tray yet. Close this window and press the add button.",
+		"emptyError": "Pick at least one menu item.",
+		"total": "Total",
+		"slot": "Pickup time",
+		"doneness": "Doneness",
+		"sauce": "Sauce",
+		"opt": {
+			"matang": "Done",
+			"gosong": "Sweet char",
+			"kacang": "Peanut",
+			"kecap": "Soy"
+		},
+		"notePh": "E.g. rice cakes separate, no shallots",
+		"submit": "Send order",
+		"success": "Order noted. We will have it ready for {slot}."
+	},
+	"event": {
+		"title": "Ask about catering",
+		"date": "Event date",
+		"sticks": "Number of skewers",
+		"sticksHint": "From 100 skewers.",
+		"minError": "Catering orders start at 100 skewers.",
+		"notePh": "Event address, delivery time, peanut or soy sauce",
+		"submit": "Send question",
+		"success": "Thank you. We will call you within one day."
+	},
+	"error": {
+		"notFound": "Page not found",
+		"description": "The address you opened does not exist at this stall.",
+		"home": "Back to home"
+	},
+	"nav": {
+		"dashboard": "Queue",
+		"tusukan": "Skewer production",
+		"penjualan": "Daily sales",
+		"bumbu": "Peanut sauce stock",
+		"acara": "Catering orders",
+		"laporan": "Weekly report"
+	},
+	"shell": {
+		"branch": "Branch",
+		"branchChanged": "Branch switched to {name}.",
+		"search": "Search menu",
+		"noMatch": "No matching menu.",
+		"user": "Pak Gempol",
+		"role": "Owner",
+		"website": "View website",
+		"logout": "Log out",
+		"shift": "Evening shift",
+		"shiftFull": "Evening shift 4 pm to 11 pm",
+		"quickSale": "Log a sale",
+		"quickSaleShort": "Log"
+	},
+	"auth": {
+		"back": "To the website",
+		"demoNote": "This is a sample screen. The sign-in button opens the panel without checking a password.",
+		"login": {
+			"label": "Admin panel",
+			"title": "Sign in to the kitchen",
+			"subtitle": "For the owner and crew of Sate Ayam Gempol.",
+			"remember": "Remember me",
+			"forgot": "Forgot password?",
+			"submit": "Sign in",
+			"noAccount": "New crew member?",
+			"register": "Register an account",
+			"success": "Good evening, Pak Gempol."
+		},
+		"register": {
+			"label": "Crew account",
+			"title": "Register new crew",
+			"subtitle": "One account per person, so production logs show who filled them in.",
+			"submit": "Create account",
+			"haveAccount": "Already have an account?",
+			"login": "Sign in",
+			"success": "Account created. Happy grilling.",
+			"passwordHint": "At least 8 characters.",
+			"agree": "I will only use this account for stall work."
+		},
+		"forgot": {
+			"label": "Forgot password",
+			"title": "Reset your password",
+			"subtitle": "Enter your account email. We will send a link to set a new password.",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"sentTitle": "Link sent",
+			"sentText": "If {email} is registered, a reset link has been sent. Check your spam folder too."
+		}
+	},
+	"role": {
+		"pembakar": "Grill cook",
+		"kasir": "Cashier",
+		"pemilik": "Owner"
+	},
+	"table": {
+		"search": "Search",
+		"empty": "No matching data.",
+		"showing": "Showing {from} to {to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pages",
+		"actions": "Actions",
+		"allStates": "All statuses",
+		"allPay": "All payment types",
+		"filterState": "Filter by status",
+		"editRow": "Edit {id}",
+		"deleteRow": "Delete {id}"
+	},
+	"toast": {
+		"created": "Entry added.",
+		"updated": "Entry updated.",
+		"deleted": "Entry deleted."
+	},
+	"confirm": {
+		"title": "Delete entry?",
+		"text": "{id} will be removed from the list. This cannot be undone."
+	},
+	"status": {
+		"selesai": "Done",
+		"berjalan": "In progress",
+		"libur": "Day off",
+		"sisa": "Leftovers",
+		"aman": "Safe",
+		"pas": "Just enough",
+		"menipis": "Running low",
+		"habis": "Out",
+		"menunggu": "Awaiting deposit",
+		"dp": "Deposit in",
+		"dibakar": "Grilling",
+		"diantar": "Delivered",
+		"batal": "Cancelled"
+	},
+	"sauce": {
+		"kacang": "Peanut",
+		"kecap": "Soy"
+	},
+	"kind": {
+		"dine": "Dine in",
+		"bungkus": "Takeaway",
+		"antar": "Delivery"
+	},
+	"pay": {
+		"tunai": "Cash",
+		"qris": "QRIS",
+		"transfer": "Transfer"
+	},
+	"day": {
+		"sen": "Mon",
+		"sel": "Tue",
+		"rab": "Wed",
+		"kam": "Thu",
+		"jum": "Fri",
+		"sab": "Sat",
+		"min": "Sun"
+	},
+	"unit": {
+		"kg": "kg",
+		"liter": "liter",
+		"karung": "sack",
+		"ikat": "bundle",
+		"pak": "pack",
+		"bal": "bale"
+	},
+	"kindEvent": {
+		"hajatan": "Wedding feast",
+		"arisan": "Gathering",
+		"kantor": "Office",
+		"pengajian": "Prayer meeting",
+		"ulangtahun": "Birthday",
+		"reuni": "Reunion"
+	},
+	"note": {
+		"pedas": "Spicy",
+		"tanpa_lontong": "No rice cake",
+		"kulit_renyah": "Crisp skin",
+		"bumbu_dipisah": "Sauce on the side"
+	},
+	"stock": {
+		"kacang": "Peanuts",
+		"kecap": "Sweet soy sauce",
+		"bawangMerah": "Shallots",
+		"bawangPutih": "Garlic",
+		"cabaiRawit": "Bird's eye chili",
+		"cabaiMerah": "Red chili",
+		"gulaMerah": "Palm sugar",
+		"garam": "Salt",
+		"terasi": "Shrimp paste",
+		"jeruk": "Limes",
+		"kemiri": "Candlenuts",
+		"merica": "Pepper",
+		"ketumbar": "Coriander",
+		"minyak": "Cooking oil",
+		"arang": "Shell charcoal",
+		"bambu": "Bamboo skewers",
+		"daun": "Banana leaves",
+		"kertasBungkus": "Wrapping paper",
+		"karet": "Rubber bands",
+		"plastikBumbu": "Sauce tubs",
+		"lontongBeras": "Rice for rice cakes",
+		"beras": "Steamed rice",
+		"kerupuk": "Crackers",
+		"teh": "Tea",
+		"gulaPasir": "Sugar",
+		"tomat": "Tomatoes",
+		"acar": "Pickles"
+	},
+	"dash": {
+		"label": "Gempol Kauman",
+		"title": "Order queue",
+		"new": "New order",
+		"moved": "Moved to {col}.",
+		"added": "Order added to the queue.",
+		"kpi": {
+			"perHour": "Orders per hour",
+			"peak": "peak 7 pm",
+			"perHourChart": "Bars of orders received each hour, 4 pm to 10 pm",
+			"wait": "Wait time",
+			"waitDelta": "2 min faster",
+			"target": "Done and target",
+			"targetSub": "orders",
+			"targetChart": "Ring of completed orders against today's target",
+			"targetLeft": "{n} more orders to go",
+			"value": "Order value",
+			"valueDelta": "+8% vs yesterday"
+		},
+		"orders": "{n} orders",
+		"minutes": "{n} min",
+		"board": "Work board",
+		"boardHint": "Drag a card or press the arrow",
+		"col": {
+			"masuk": "Received",
+			"dibakar": "Grilling",
+			"menunggu": "Ready",
+			"selesai": "Done"
+		},
+		"cardLine": "{n} skewers, {sauce}, {kind}",
+		"advance": "Move {id} to {col}",
+		"emptyCol": "Empty",
+		"trend": "Skewers sold",
+		"trendUnit": "7 days",
+		"trendChart": "Line of skewers sold per day this week compared with last week",
+		"thisWeek": "This week",
+		"lastWeek": "Last week",
+		"mix": "Order mix",
+		"mixUnit": "percent",
+		"mixSate": "Chicken satay",
+		"mixKulit": "Skin satay",
+		"mixAti": "Liver and gizzard",
+		"mixLontong": "Rice cakes",
+		"mixCenter": "skewers and rice cakes",
+		"mixChart": "Donut of order composition",
+		"heat": "Busy hours",
+		"heatUnit": "orders per hour",
+		"heatChart": "Heatmap of orders by day and hour",
+		"top": "Best sellers",
+		"topUnit": "servings, 30 days",
+		"d": {
+			"sticks": "Skewers",
+			"lontong": "Rice cakes",
+			"sauce": "Sauce",
+			"kind": "Type",
+			"time": "Time in",
+			"note": "Notes"
+		},
+		"noNote": "None",
+		"sticksN": "{n} skewers",
+		"moveTo": "Move to {col}"
+	},
+	"tusuk": {
+		"label": "Grill kitchen",
+		"add": "Log production",
+		"edit": "Edit production",
+		"col": {
+			"date": "Date",
+			"kg": "Chicken",
+			"sticks": "Skewers",
+			"skin": "Skin",
+			"liver": "Liver and gizzard",
+			"freezer": "Freezer left",
+			"crew": "Crew",
+			"state": "Status"
+		},
+		"ind": {
+			"sticks": "Skewers made",
+			"today": "today",
+			"sticksChart": "Bars of skewers made per day, last 14 days",
+			"kg": "Chicken cut",
+			"perKg": "27 skewers per kg",
+			"freezer": "Raw skewers in the freezer",
+			"cap": "capacity 120"
+		}
+	},
+	"jual": {
+		"label": "Cashier",
+		"add": "Log a sale",
+		"edit": "Edit sale",
+		"walkin": "Walk-in customer",
+		"autoHint": "Auto-calculated: {v}",
+		"col": {
+			"id": "Receipt",
+			"time": "Time",
+			"customer": "Customer",
+			"sticks": "Skewers",
+			"lontong": "Rice cakes",
+			"sauce": "Sauce",
+			"payment": "Paid by",
+			"total": "Total",
+			"kind": "Type"
+		},
+		"ind": {
+			"revenue": "Revenue today",
+			"trx": "{n} transactions",
+			"sticks": "Skewers sold today",
+			"per10": "{n} servings of 10",
+			"goal": "Today's goal 600 skewers",
+			"pay": "Payment methods",
+			"payChart": "Revenue split by payment method"
+		}
+	},
+	"bumbu": {
+		"label": "Sauce kitchen",
+		"add": "Add ingredient",
+		"edit": "Edit ingredient",
+		"unit": "Unit",
+		"min": "Minimum level",
+		"none": "None",
+		"noMin": "No minimum",
+		"col": {
+			"name": "Ingredient",
+			"stock": "Stock",
+			"level": "Level",
+			"portion": "Per serving",
+			"price": "Unit price",
+			"supplier": "Supplier",
+			"state": "Status"
+		},
+		"ind": {
+			"low": "To buy",
+			"lowN": "{n} items",
+			"of": "of {n} items",
+			"portions": "Servings from peanut stock",
+			"portionsSub": "70 g per serving",
+			"arang": "{n} sacks of charcoal left",
+			"tight": "Closest to the minimum"
+		}
+	},
+	"acara": {
+		"label": "Order book",
+		"add": "Log a catering order",
+		"edit": "Edit catering order",
+		"kind": "Event type",
+		"place": "Place",
+		"time": "Delivery time",
+		"col": {
+			"id": "Code",
+			"name": "Customer",
+			"date": "Time",
+			"sticks": "Skewers",
+			"total": "Total",
+			"dp": "Deposit",
+			"state": "Status"
+		},
+		"ind": {
+			"cal": "Skewers, next 14 days",
+			"days": "per day",
+			"calChart": "Bars of catering skewers per day, next 14 days",
+			"dp": "Deposits collected",
+			"of": "of {v}",
+			"next": "Next event",
+			"none": "None yet"
+		}
+	},
+	"lap": {
+		"label": "Summary",
+		"export": "Download",
+		"exportInfo": "Sample screen: the report file is not downloaded.",
+		"add": "Report note",
+		"noteTitle": "Note title",
+		"noteSaved": "Note saved.",
+		"chart": "Skewers per day",
+		"chartUnit": "skewers",
+		"chartLabel": "Line of skewers sold per day, selected week against the week before",
+		"chartNow": "Selected week",
+		"chartPrev": "Week before",
+		"week": "Choose week",
+		"w1": "This week",
+		"w2": "Last week",
+		"w3": "2 weeks ago",
+		"w4": "3 weeks ago",
+		"wAll": "All, 28 days",
+		"searchPh": "Search report code",
+		"busiest": "Busiest",
+		"busy": "Busy",
+		"normal": "Normal",
+		"col": {
+			"date": "Day",
+			"sticks": "Skewers",
+			"revenue": "Revenue",
+			"purchase": "Purchases",
+			"profit": "Profit",
+			"flag": "Note"
+		},
+		"ind": {
+			"revenue": "Weekly revenue",
+			"profit": "profit {v}",
+			"sticks": "Skewers sold",
+			"days": "{n} open days",
+			"sticksChart": "Bars of skewers sold per day",
+			"best": "Busiest day"
+		}
+	},
+	"kbd": {
+		"search": "Ctrl K"
+	}
+}
